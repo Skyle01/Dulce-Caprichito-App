@@ -1,0 +1,378 @@
+# ============================================================================
+# ARCHIVOS GENERALES Y DE SISTEMA
+# ============================================================================
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+Thumbs.db
+*.bak
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.directory
+
+# ============================================================================
+# ENTORNOS DE DESARROLLO Y IDEs
+# ============================================================================
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Visual Studio
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+
+# Eclipse
+.eclipse/
+.settings/
+.classpath
+.project
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+.vim/
+.swp
+.swo
+*~
+
+# Others
+*.swp
+*.swo
+.tern-port
+.env.local
+.env.*.local
+
+# ============================================================================
+# NODE.JS Y NPM
+# ============================================================================
+# Dependencies
+node_modules/
+npm-debug.log
+npm-error.log
+yarn-debug.log
+yarn-error.log
+pnpm-debug.log
+lerna-debug.log
+
+# Production
+dist/
+build/
+.next/
+out/
+.nuxt/
+coverage/
+
+# Misc
+.cache
+.parcel-cache
+.next
+out
+.cache/
+.eslintcache
+.stylelintcache
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Package manager
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ============================================================================
+# VARIABLES DE ENTORNO Y SECRETOS
+# ============================================================================
+# Environment variables - NUNCA SUBIR CLAVES PRIVADAS
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.backup
+.env.old
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+
+# AWS
+.aws/
+credentials
+.aws/credentials
+.aws/config
+
+# API Keys y Secretos
+secrets.json
+secrets.yaml
+secrets.yml
+credentials.json
+api_keys.json
+private_key.pem
+id_rsa
+id_rsa.pub
+*.key
+*.pem
+*.p8
+*.p12
+*.pfx
+
+# Archivos de configuración sensibles
+config/secrets.js
+config/keys.js
+server/config/keys.js
+config.local.js
+database.yml
+db.config.js
+db.config.local.js
+
+# Archivos específicos de base de datos con credenciales
+**/config/database.js
+**/src/config/db.js
+**/src/config/database.js
+**/src/db.js
+**/database/config.js
+
+# Archivos de autenticación y JWT
+**/config/auth.js
+**/config/jwt.js
+**/src/config/auth.js
+**/src/controllers/authController.js (si contiene credenciales hardcodeadas)
+
+# ============================================================================
+# FLUTTER Y DART ESPECÍFICO
+# ============================================================================
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+
+# ============================================================================
+# ANDROID ESPECÍFICO
+# ============================================================================
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+.gradle/
+.gradle
+local.properties
+*.apk
+*.aar
+*.ap_
+*.aab
+*.asm
+.build-id
+output-metadata.json
+signing/
+keystore/
+*.keystore
+*.jks
+
+# ============================================================================
+# iOS Y macOS ESPECÍFICO
+# ============================================================================
+# iOS/macOS
+Pods/
+Podfile.lock
+.symlinks/
+Flutter/Flutter.framework
+Flutter/Flutter.podspec
+**/ios/**/*.pbxuser
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.perspectivev3
+**/ios/**/*.xcworkspace/xcuserdata/
+**/ios/**/*.xcworkspace/xcshareddata/
+**/ios/**/*.xcodeproj/xcuserdata/
+**/ios/**/*.xcodeproj/xcshareddata/
+**/macos/**/*.pbxuser
+**/macos/**/*.mode1v3
+**/macos/**/*.mode2v3
+**/macos/**/*.perspectivev3
+**/macos/**/*.xcworkspace/xcuserdata/
+**/macos/**/*.xcworkspace/xcshareddata/
+**/macos/**/*.xcodeproj/xcuserdata/
+**/macos/**/*.xcodeproj/xcshareddata/
+
+# ============================================================================
+# BASES DE DATOS
+# ============================================================================
+# SQLite
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# MongoDB
+mongo_data/
+.mongorc.js
+
+# PostgreSQL
+postgres_data/
+pgdata/
+
+# MySQL
+mysql_data/
+mysql/
+
+# ============================================================================
+# REPORTES Y LOGS
+# ============================================================================
+# Test coverage
+coverage/
+.coverage/
+htmlcov/
+.nyc_output/
+__coverage__/
+
+# Reports
+reports/
+test-results/
+junit.xml
+clover.xml
+
+# Logs
+logs/
+*.log
+debug.log
+error.log
+
+# ============================================================================
+# SISTEMA OPERATIVO
+# ============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+.directory
+.Trash-*/
+
+# ============================================================================
+# HERRAMIENTAS Y BUILD
+# ============================================================================
+# Webpack
+dist/
+build/
+.webpack/
+
+# Babel
+.babelrc.local
+
+# TypeScript
+*.tsbuildinfo
+dist/
+build/
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# ============================================================================
+# OTROS ARCHIVOS SENSIBLES
+# ============================================================================
+# API keys en archivos
+.apikey
+apikey.json
+auth.json
+tokens.json
+refresh_token.json
+
+# Cache
+.cache/
+.eslintcache
+.node_repl_history
+.npm
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# Runtime
+*.pid
+*.pid.lock
+*.seed
+
+# IDE específico
+.vscode-test/
+.testcache/
+
+# Archivos temporales
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# OS generated files
+.env.*.swp
+.env.*.swo
+.env~
